@@ -58,13 +58,13 @@ GroupMate will follow a freemium model. Core student features will remain free. 
 
 **Team Name:** GroupMate Development Team
 
-| Member | Name / GitHub username | Responsibility |
+| Member | Name  | Responsibility |
 |---|---|---|
 | Member 1 | To be assigned | To be assigned |
 | Member 2 | To be assigned | To be assigned |
 | Member 3 | To be assigned | To be assigned |
 | Member 4 | To be assigned | To be assigned |
-| Member 5 | To be assigned | To be assigned |
+
 
 ## Repository Structure
 
